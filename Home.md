@@ -1,5 +1,5 @@
 ## 프로젝트 소개
-- [프로젝트 개요, 기획 배경]()
+- [프로젝트 개요, 기획 배경](https://github.com/Hwangseoeun/dear-backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94,-%EA%B8%B0%ED%9A%8D-%EB%B0%B0%EA%B2%BD)
 - [주요 기능]()
 
 ## 기술 스택
